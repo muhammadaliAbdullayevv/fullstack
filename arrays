@@ -1,0 +1,16 @@
+
+
+
+let book = {title: "o'tgan kunlar", author: "Abdulla Qodiriy"}
+console.log(book);
+
+
+
+
+let cat ={
+    name: "mosh",
+    age: 3
+}
+
+console.log(cat.name);
+console.log(cat[`age`]);
